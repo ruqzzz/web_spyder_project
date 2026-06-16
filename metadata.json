@@ -1,0 +1,8 @@
+{
+  "name": "Python Web Scraper Workspace",
+  "description": "Multi-threaded, SHA-256 deduplicated, and robots.txt-compliant Python Web Scraper using BeautifulSoup & Requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
