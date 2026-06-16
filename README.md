@@ -22,7 +22,7 @@ A robust, thread-safe, and server-compliant web scraping engine built in Python 
 
 ## Technical Architecture
 
-Below is a breakdown of how the scraper addresses resource performance, deduplication, and courtesy:
+Below is a breakdown of how the scraper addresses resource performance and deduplication:
 
 ```
 [Target URLs List] 
